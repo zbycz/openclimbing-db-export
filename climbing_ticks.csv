@@ -1562,3 +1562,8 @@ id,osmUserId,osmType,osmId,timestamp,style,myGrade,note,pairing
 3915,24431058,node,14464322136,2018-07-20T10:08:34.182Z,TR,VI,,"{""partners"":""Tommy S.""}"
 3916,24431058,node,14464333686,2018-07-20T10:08:34.182Z,OS,V,,"{""partners"":""Tommy S.""}"
 3917,24431058,node,14464322613,2018-07-20T10:08:34.182Z,OS,2/IV,,"{""partners"":""Tommy S.""}"
+3918,24431058,node,14468970650,2018-07-27T07:59:49.534Z,TR,VIIa,,"{""partners"":""Christian S.""}"
+3919,24431058,node,14468953854,2018-07-27T07:59:49.534Z,AF,VIIb,,"{""partners"":""Christian S.""}"
+3920,24431058,node,14468970658,2018-07-27T07:59:49.534Z,TR,VIIc,,"{""partners"":""Christian S.""}"
+3921,24431058,node,14468977446,2018-07-27T07:59:49.534Z,FL,VI,,"{""partners"":""Christian S.""}"
+3922,24431058,node,14468979708,2018-07-27T07:59:49.534Z,OS,III,,"{""partners"":""Christian S.""}"
