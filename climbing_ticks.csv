@@ -1571,3 +1571,7 @@ id,osmUserId,osmType,osmId,timestamp,style,myGrade,note,pairing
 3924,24431058,node,14475045356,2018-08-11T08:04:49.035Z,OS,VIIb,,"{""partners"":""Christian H., Bernhard A. G.""}"
 3925,24431058,node,14475064125,2018-08-16T08:04:49.035Z,TR,IV,,"{""partners"":""Christian H.""}"
 3926,24431058,node,14475051019,2018-08-16T08:04:49.035Z,OS,VIIb,,"{""partners"":""Christian H.""}"
+3927,9631658,node,14257187769,2026-12-13T16:09:57.090Z,OS,,,"{""partners"":""@kdoasi ""}"
+3928,9631658,node,14257187765,2026-12-13T16:09:57.090Z,OS,,,"{""partners"":""@kdoasi ""}"
+3929,24008154,node,14257187769,2026-12-13T16:09:57.090Z,FL,,,"{""partners"":""@jvaclavik""}"
+3930,24008154,node,14257187765,2026-12-13T16:09:57.090Z,FL,,,"{""partners"":""@jvaclavik""}"
