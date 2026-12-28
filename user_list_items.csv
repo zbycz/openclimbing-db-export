@@ -205,7 +205,6 @@ id,listId,shortId,label,poiType,lon,lat,addedAt
 272,9,r21585483,Desplomilandia,"Climbing Area",-4.7683393,36.9556651,2026-12-25T13:37:36.229Z
 274,1,n14265712556,WiFi,"Climbing Route Start",-4.7764869,36.9512821,2026-12-25T19:26:04.818Z
 275,1,n14265712557,Facilonga,"Climbing Route Start",-4.7765011,36.9512766,2026-12-25T19:26:25.227Z
-276,1,n14265712559,Kuki,"Climbing Route Start",-4.7765294,36.9512655,2026-12-25T19:26:39.569Z
 277,1,n14265712560,Pingo,"Climbing Route Start",-4.7765435,36.9512599,2026-12-25T19:26:41.989Z
 278,1,n14265705359,"Sin mantenimiento","Climbing Route Start",-4.7791216,36.9505821,2026-12-25T19:28:00.892Z
 279,1,n14265705361,"Debora cuerpos","Climbing Route Start",-4.7790737,36.950574,2026-12-25T19:28:34.858Z
@@ -229,3 +228,4 @@ id,listId,shortId,label,poiType,lon,lat,addedAt
 298,58,r21515297,Central,"Lezecký sektor/skála",-4.6904802,36.9309489,2026-12-26T21:26:48.251Z
 299,58,n14487515550,"Three-Sixty L1","Lezecká cesta (začátek)",-4.7418054,36.9108463,2026-12-26T21:39:15.444Z
 300,58,r21606116,"Escalera Arabe","Lezecký sektor/skála",-4.74834615,36.916112,2026-12-26T21:45:37.402Z
+302,1,w815980325,Reguchillo,"Track / Land-Access Road",-3.8435171,37.7534472,2026-12-28T10:47:54.344Z
