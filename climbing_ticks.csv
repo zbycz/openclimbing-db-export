@@ -907,7 +907,7 @@ id,osmUserId,osmType,osmId,timestamp,style,myGrade,note,pairing
 3244,24431058,node,14159178991,2015-04-19T09:03:06.180Z,FL,III,,"{""partners"":""Susann U.""}"
 3245,24431058,node,14159178992,2015-04-19T09:13:54.357Z,FL,IV,,"{""partners"":""Susann U.""}"
 3246,24431058,node,14159165632,2015-04-19T09:14:47.582Z,FL,I,,"{""partners"":""Susann U.""}"
-3247,24431058,node,14159208550,2015-04-21T09:19:05.514Z,TR,VIIa,,"{""partners"":""Maik K.""}"
+3247,24431058,node,14159208550,2015-04-21T09:19:05.514Z,AL,VIIa,,"{""partners"":""Maik K.""}"
 3248,10175842,node,13397207475,2026-09-06T11:26:25.976Z,OS,,,
 3251,24189237,node,13834690403,2026-09-06T14:52:20.323Z,OS,,,
 3252,24431058,node,14162785727,2015-04-25T14:52:29.639Z,FL,VIIb,,"{""partners"":""Marvin D.""}"
@@ -921,7 +921,7 @@ id,osmUserId,osmType,osmId,timestamp,style,myGrade,note,pairing
 3260,24431058,node,14166175458,2015-05-02T09:16:32.087Z,TR,IV,,"{""partners"":""Marvin D., Susann U., Anna S.""}"
 3261,24431058,node,14166202515,2015-05-02T09:17:31.616Z,TR,II,,"{""partners"":""Marvin D., Anna S.""}"
 3262,24431058,node,14166212475,2015-05-02T09:18:11.928Z,TR,VIIb,,"{""partners"":""Marvin D., Anna S.""}"
-3263,24431058,node,14166223424,2015-05-10T09:31:44.427Z,TR,V,,"{""partners"":""Maik K.""}"
+3263,24431058,node,14166223424,2015-05-10T09:31:44.427Z,AL,V,,"{""partners"":""Maik K.""}"
 3264,24431058,node,14166217071,2015-05-10T09:32:34.094Z,FL,V,,"{""partners"":""Maik K.""}"
 3265,24431058,node,14166223072,2015-05-10T09:33:33.365Z,FL,VI,,"{""partners"":""Maik K.""}"
 3266,24189237,node,13834527298,2026-09-06T13:48:33.905Z,OS,,,
@@ -1001,10 +1001,10 @@ id,osmUserId,osmType,osmId,timestamp,style,myGrade,note,pairing
 3342,24431058,node,14188975578,2015-08-30T11:47:36.878Z,FL,VI,,"{""partners"":""Christian H.""}"
 3343,24431058,node,14189004344,2015-08-30T11:48:25.983Z,FL,IV,,"{""partners"":""Christian H.""}"
 3344,24431058,node,14189007876,2015-08-30T11:49:51.080Z,TR,VI,,"{""partners"":""Christian H.""}"
-3345,24431058,node,14189067417,2015-08-31T12:14:41.821Z,TR,VIIa,,"{""partners"":""Maik K.""}"
+3345,24431058,node,14189067417,2015-08-31T12:14:41.821Z,AL,VIIa,,"{""partners"":""Maik K.""}"
 3346,24431058,node,14189081668,2015-08-31T12:15:48.345Z,FL,IV,,"{""partners"":""Maik K.""}"
 3347,24431058,node,14189099507,2015-08-31T12:17:03.039Z,FL,IV,,"{""partners"":""Maik K.""}"
-3348,24431058,node,14189095035,2015-09-01T12:17:42.259Z,TR,III,,"{""partners"":""Maik K.""}"
+3348,24431058,node,14189095035,2015-09-01T12:17:42.259Z,AL,III,,"{""partners"":""Maik K.""}"
 3349,24431058,node,14189117825,2015-09-13T12:30:24.391Z,FL,V,,"{""partners"":""Maik K.""}"
 3350,24431058,node,14189067429,2015-09-13T12:30:57.493Z,FL,VI,,"{""partners"":""Maik K.""}"
 3351,24431058,node,14189096695,2015-09-13T12:32:26.154Z,TR,VI,,"{""partners"":""Maik K.""}"
@@ -1022,7 +1022,7 @@ id,osmUserId,osmType,osmId,timestamp,style,myGrade,note,pairing
 3363,24011695,node,13834684442,2026-09-19T15:04:23.484Z,OS,,,
 3364,24011695,node,13834684441,2026-09-19T15:04:37.592Z,PP,,,
 3365,23609787,node,13986948431,2026-09-20T21:55:20.348Z,RP,,,
-3366,24431058,node,14203084505,2015-09-27T06:32:26.340Z,TR,VI,,"{""partners"":""Katharina L., Marvin D.""}"
+3366,24431058,node,14203084505,2015-09-27T06:32:26.340Z,AL,VI,,"{""partners"":""Katharina L., Marvin D.""}"
 3367,24431058,node,14203074890,2015-09-27T06:33:30.184Z,OS,V,,"{""partners"":""Katharina L., Marvin D.""}"
 3368,24431058,node,14203052393,2015-09-27T06:34:17.533Z,TR,VIIb,,"{""partners"":""Marvin D., Katharina L.""}"
 3369,24431058,node,14203083238,2015-10-01T06:36:05.533Z,AF,VIIa,,"{""partners"":""Maik K.""}"
@@ -1143,11 +1143,11 @@ id,osmUserId,osmType,osmId,timestamp,style,myGrade,note,pairing
 3487,23609787,node,13997292628,2026-09-27T07:15:35.911Z,RP,7a,,
 3488,23609787,node,13997292607,2026-09-27T07:16:32.655Z,TR,,,
 3489,24431058,node,14226145671,2016-04-30T08:04:24.480Z,FL,VI,,"{""partners"":""Maik K.""}"
-3490,24431058,node,14226155306,2016-04-30T08:04:24.480Z,TR,V,,"{""partners"":""Maik K.""}"
+3490,24431058,node,14226155306,2016-04-30T08:04:24.480Z,AL,V,,"{""partners"":""Maik K.""}"
 3491,24431058,node,14226149789,2016-04-30T08:04:24.480Z,TR,VIIa,,"{""partners"":""Maik K.""}"
 3492,24431058,node,14226183486,2016-04-30T08:04:24.480Z,AF,VI,,"{""partners"":""Maik K.""}"
 3493,24431058,node,14226220232,2016-05-05T08:04:24.480Z,OS,III,,
-3494,24431058,node,14226226507,2016-05-05T08:04:24.480Z,TR,I,,"{""partners"":""Susannn U., Peggy A., Martin P.""}"
+3494,24431058,node,14226226507,2016-05-05T08:04:24.480Z,AL,I,,"{""partners"":""Susannn U., Peggy A., Martin P.""}"
 3495,24431058,node,13098534384,2016-06-04T11:35:19.685Z,FL,VI,,"{""partners"":""Christian H.""}"
 3496,24431058,node,13098887026,2016-06-04T11:35:19.685Z,TR,IV,,"{""partners"":""Christian H.""}"
 3497,24431058,node,14226945319,2016-06-05T11:35:19.685Z,OS,II,,"{""partners"":""Peggy A., Susann P., Martin P.""}"
@@ -1183,14 +1183,14 @@ id,osmUserId,osmType,osmId,timestamp,style,myGrade,note,pairing
 3527,24431058,node,14233776994,2016-06-26T08:03:04.133Z,TR,V,,"{""partners"":""Christian H.""}"
 3528,24431058,node,14233775721,2016-06-26T08:03:04.133Z,TR,VIIa,,"{""partners"":""Christian H.""}"
 3529,24431058,node,14233649797,2016-06-26T08:03:04.133Z,FS,I,,"{""partners"":""Christian H.""}"
-3530,24431058,node,14233719879,2016-06-27T08:03:04.133Z,TR,VI,,"{""partners"":""Maik K.""}"
+3530,24431058,node,14233719879,2016-06-27T08:03:04.133Z,AL,VI,,"{""partners"":""Maik K.""}"
 3531,24431058,node,14233789455,2016-06-27T08:03:04.133Z,TR,VIIa,,"{""partners"":""Norman R., Maik K.""}"
 3532,24431058,node,14233803220,2016-06-27T08:03:04.133Z,TR,V,,"{""partners"":""Maik K.""}"
 3533,24431058,node,14233627172,2016-06-27T08:03:04.133Z,FS,III,,"{""partners"":""Maik K.""}"
 3534,24431058,node,14233833438,2016-07-09T08:03:04.133Z,FL,IV,,"{""partners"":""Christian H.""}"
 3535,24431058,node,14233858367,2016-07-09T08:03:04.133Z,FL,V,,"{""partners"":""Christian H.""}"
 3536,24431058,node,14233851306,2016-07-09T08:03:04.133Z,TR,III,,"{""partners"":""Christian H.""}"
-3537,24431058,node,14233862593,2016-07-09T08:03:04.133Z,TR,VIIa,,"{""partners"":""Christian H.""}"
+3537,24431058,node,14233862593,2016-07-09T08:03:04.133Z,AL,VIIa,,"{""partners"":""Christian H.""}"
 3538,24431058,node,14238107511,2016-07-10T07:33:15.913Z,FL,I,,"{""partners"":""Peggy A., Martin P., Susann P.""}"
 3539,24431058,node,14237814239,2016-07-10T07:33:15.913Z,FL,II,,"{""partners"":""Peggy A., Martin P.""}"
 3540,24431058,node,14238118441,2016-07-16T07:33:15.913Z,TR,VI,,"{""partners"":""Christian H.""}"
@@ -1222,7 +1222,7 @@ id,osmUserId,osmType,osmId,timestamp,style,myGrade,note,pairing
 3568,24431058,node,14251360539,2016-07-30T08:21:31.191Z,TR,IV,,"{""partners"":""Katharina L.""}"
 3569,24431058,node,14251380642,2016-07-30T08:21:31.191Z,AF,VI,,"{""partners"":""Katharina L.""}"
 3570,24431058,node,14251383292,2016-07-30T08:21:31.191Z,TR,VIIa,,"{""partners"":""Katharina L.""}"
-3571,24431058,node,14251372985,2016-07-30T08:21:31.191Z,TR,VIIb,,"{""partners"":""Katharina L.""}"
+3571,24431058,node,14251372985,2016-07-30T08:21:31.191Z,AL,VIIb,,"{""partners"":""Katharina L.""}"
 3572,24431058,node,14251420571,2016-07-30T08:21:31.191Z,TR,II,,"{""partners"":""Katharina L.""}"
 3573,24431058,node,14251385825,2016-07-30T08:21:31.191Z,FL,IV,,"{""partners"":""Katharina L.""}"
 3574,24008154,node,13834527295,2026-10-03T08:34:48.109Z,OS,,,"{""partners"":""@martina""}"
@@ -1479,7 +1479,7 @@ id,osmUserId,osmType,osmId,timestamp,style,myGrade,note,pairing
 3832,24431058,node,14386376524,2017-09-30T12:25:10.712Z,TR,VIIa,,"{""partners"":""Christian G., Anna S.""}"
 3833,24431058,node,14386511530,2017-09-30T12:25:10.712Z,TR,VI,,"{""partners"":""Christian G., Anna S.""}"
 3834,24431058,node,14386511531,2017-09-30T12:25:10.712Z,TR,VIIa,,
-3835,24431058,node,14386555923,2017-10-01T12:25:10.712Z,TR,VIIb,,"{""partners"":""Christian G., Anna S.""}"
+3835,24431058,node,14386555923,2017-10-01T12:25:10.712Z,AL,VIIb,,"{""partners"":""Christian G., Anna S.""}"
 3836,24431058,node,14386562815,2017-10-02T12:25:10.712Z,TR,VIIb,,"{""partners"":""Christian G., Anna S.""}"
 3837,24431058,node,14333304152,2017-10-15T09:04:58.769Z,AF,VIIa,,"{""partners"":""Marvin D.""}"
 3838,24431058,node,14395045326,2017-10-15T09:04:58.769Z,TR,V,,"{""partners"":""Marvin D.""}"
@@ -1564,7 +1564,7 @@ id,osmUserId,osmType,osmId,timestamp,style,myGrade,note,pairing
 3917,24431058,node,14464322613,2018-07-20T10:08:34.182Z,OS,2/IV,,"{""partners"":""Tommy S.""}"
 3918,24431058,node,14468970650,2018-07-27T07:59:49.534Z,TR,VIIa,,"{""partners"":""Christian S.""}"
 3919,24431058,node,14468953854,2018-07-27T07:59:49.534Z,AF,VIIb,,"{""partners"":""Christian S.""}"
-3920,24431058,node,14468970658,2018-07-27T07:59:49.534Z,TR,VIIc,,"{""partners"":""Christian S.""}"
+3920,24431058,node,14468970658,2018-07-27T07:59:49.534Z,AL,VIIc,,"{""partners"":""Christian S.""}"
 3921,24431058,node,14468977446,2018-07-27T07:59:49.534Z,FL,VI,,"{""partners"":""Christian S.""}"
 3922,24431058,node,14468979708,2018-07-27T07:59:49.534Z,OS,III,,"{""partners"":""Christian S.""}"
 3923,24431058,node,14475045355,2018-08-11T08:04:49.035Z,OS,VIIa,,
@@ -1781,7 +1781,6 @@ id,osmUserId,osmType,osmId,timestamp,style,myGrade,note,pairing
 4152,24008154,node,14265712561,2026-12-27T13:06:52.255Z,FL,,,"{""partners"":""@_LONESTAR_ @backflop @Gibisek @jvaclavik""}"
 4153,9631658,node,14265712557,2026-12-27T13:06:52.255Z,FL,,,"{""partners"":""@_LONESTAR_ @backflop @Gibisek @kdoasi""}"
 4154,24008154,node,14265712556,2026-12-27T13:06:52.255Z,FL,,,"{""partners"":""@_LONESTAR_ @backflop @Gibisek @jvaclavik""}"
-4155,24900089,node,14271484310,2026-12-28T16:35:25.174Z,OS,,,
 4156,24900089,node,14271484311,2026-12-28T16:35:29.411Z,OS,,,
 4158,24900089,node,14271484319,2026-12-28T16:35:42.057Z,OS,,,
 4159,24900089,node,14271484318,2026-12-28T16:35:55.215Z,OS,,,
@@ -1824,3 +1823,5 @@ id,osmUserId,osmType,osmId,timestamp,style,myGrade,note,pairing
 4198,24011695,node,14254911705,2026-12-29T18:33:53.631Z,OS,,,
 4199,24008154,node,14254911718,2026-12-29T15:19:55.942Z,OS,,,"{""partners"":""@jvaclavik @KBártík""}"
 4200,24008154,node,14254911715,2026-12-29T17:59:58.161Z,OS,,,"{""partners"":""@jvaclavik @KBártík""}"
+4202,24008154,node,14257187779,2026-12-30T19:19:41.680Z,OS,,,
+4203,24008154,node,14257187779,2026-12-21T19:21:09.725Z,TR,,,"{""partners"":""@jvaclavik""}"
